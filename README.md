@@ -50,16 +50,24 @@
   ♡ ♡ ♡ 
 
   [collective main](https://github.com/puppypilled)
-  
-  [sev's shedletsky](https://github.com/bladedfeathers) 
 </details>
 
 <details>
-<summary>&nbsp; &nbsp; &nbsp; ✦ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ◞ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ${\textsf{\color{#FFD484}interests}}$</summary>
-txtxttxtxtx
+<summary>&nbsp; &nbsp; &nbsp; &nbsp; ${\textsf{\color{#FFD484}interests}}$</summary>
+Dandy's World, A ReGect, SMG4, music n other . . 
+  <br>
+  <br>
+  always feel free to interact, 
+  <br>
+  whisper me for a faster response.
+  <br>
+  BMF !! 
 </details>
    </th>
   </tr>
  </table>
 
 &nbsp; 
+
+<img align="right" src="https://github.com/user-attachments/assets/9196470a-d040-4b56-9f6e-d4771c9ab259" alt="Alt text" width="500">
+
