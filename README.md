@@ -3,6 +3,8 @@
 <br>
 <br>
 <br>
-<br>
-$$\color{bf2f37}\text{cemi or cassian}$$
-$$\color{ea6d3d}\text{he/him only}$$
+  <br>
+      <br>
+      <br>
+      ${\textsf{\color{#bf3c2d} cemi or cassian }}$ <br>
+      ${\textsf{\color{#c2452d} he / him only}}$
