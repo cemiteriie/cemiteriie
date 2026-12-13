@@ -4,7 +4,7 @@
 <br>
 <br>
   <br>
-      <br>
-      <br>
-      ${\textsf{\color{#bf3c2d} cemi or cassian }}$ <br>
-      ${\textsf{\color{#c2452d} he / him only}}$
+     <p align="center">
+  ${\textsf{\color{#bf3c2d} cemi or cassian }}$ <br>
+  ${\textsf{\color{#c2452d} he \text{/} him only}}$
+</p>
